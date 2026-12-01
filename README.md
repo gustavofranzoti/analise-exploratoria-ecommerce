@@ -1,5 +1,5 @@
 
-# E-commerce Sales Analysis
+# Análise Exploratória de Dados de um E-commerce
 
 ## 1. Contexto do negócio
 
